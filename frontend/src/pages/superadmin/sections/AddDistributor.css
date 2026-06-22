@@ -1,0 +1,7 @@
+/* ADD DISTRIBUTOR — UNIFIED PALETTE */
+.add-distributor { max-width: 1000px; margin: 0 auto; }
+.addd-header { margin-bottom: 28px; }
+.addd-title { font-size: 24px; font-weight: 700; color: var(--text-dark); margin: 0 0 6px 0; letter-spacing: -0.03em; }
+.addd-subtitle { font-size: 14px; color: var(--text-muted); margin: 0; font-weight: 400; }
+.addd-form { background-color: var(--bg-card); border-radius: var(--radius-xl); padding: 32px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color); }
+@media (max-width: 768px) { .addd-form { padding: 24px 20px; } }

@@ -1,0 +1,348 @@
+/* ==========================================================================
+   THEME DESIGN TOKEN VARIABLES (SYNCHRONIZED WITH MEDICAL HOMEPAGE)
+   ========================================================================== */
+:root {
+  --theme-primary: #0d9488;          /* Clinical Teal */
+  --theme-primary-hover: #0f766e;    /* Deep Emerald */
+  --theme-primary-light: rgba(13, 148, 136, 0.06);
+  --theme-border-tint: rgba(13, 148, 136, 0.12);
+  
+  --theme-dark: #0f172a;             /* Rich Slate Text */
+  --theme-body-text: #475569;        /* Slate Muted Text */
+  --theme-muted: #64748b;            /* Slate Light */
+  --theme-border: #e2e8f0;           /* Framework Layout Matrix Separators */
+  --theme-bg-layout: #f4f7f6;        /* Clean medical background canvas */
+  
+  /* Accent Notification Anchors */
+  --theme-accent-green: #10b981;     /* Success Green */
+  --theme-accent-amber: #f59e0b;     /* Warning Alert Amber */
+  --theme-accent-red: #ef4444;       /* Danger Drop Red */
+}
+
+/* ==========================================================================
+   ISOLATION DECREE: Locks sizing calculations down completely
+   ========================================================================== */
+.all-staff,
+.all-staff *,
+.all-staff *::before,
+.all-staff *::after {
+  box-sizing: border-box;
+}
+
+.all-staff {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  padding: 40px;
+}
+
+/* ==========================================================================
+   SYNCHRONIZED VIEWPORT BLOCK HEADERS
+   ========================================================================== */
+.staff-header {
+  margin-bottom: 32px;
+}
+
+.staff-section-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--theme-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 10px;
+  background: var(--theme-primary-light);
+  padding: 4px 12px;
+  border-radius: 100px;
+  border: 1px solid var(--theme-border-tint);
+}
+
+.staff-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--theme-dark);
+  margin: 0 0 6px 0;
+  letter-spacing: -0.03em;
+}
+
+.staff-subtitle {
+  font-size: 14px;
+  color: var(--theme-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   IMMUTABLE STATS GRID CHIPS
+   ========================================================================== */
+.staff-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.staff-stat-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.02);
+  border: 1px solid var(--theme-border);
+  border-top: 3px solid var(--theme-border);
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.staff-stat-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Color Code Stat Top-Borders to Match Portal Styling */
+.staff-stats-grid .staff-stat-card:nth-child(1) { border-top-color: var(--theme-muted); }
+.staff-stats-grid .staff-stat-card:nth-child(2) { border-top-color: var(--theme-accent-green); }
+.staff-stats-grid .staff-stat-card:nth-child(3) { border-top-color: var(--theme-primary); }
+.staff-stats-grid .staff-stat-card:nth-child(4) { border-top-color: var(--theme-accent-amber); }
+
+.staff-stat-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--theme-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0 0 10px 0;
+}
+
+.staff-stat-value {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--theme-dark);
+  margin: 0 0 4px 0;
+  letter-spacing: -0.03em;
+}
+
+/* Unified System Context Color Shifts */
+.staff-stat-value.green { color: var(--theme-accent-green); }
+.staff-stat-value.blue { color: var(--theme-primary); }
+.staff-stat-value.red { color: var(--theme-accent-amber); }
+
+.staff-stat-sub {
+  font-size: 12px;
+  color: var(--theme-body-text);
+}
+
+/* ==========================================================================
+   TOOLBAR FILTER SYSTEM STRIPS
+   ========================================================================== */
+.staff-toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.staff-search {
+  flex: 1;
+  max-width: 360px;
+  height: 42px;
+  padding: 0 16px;
+  border: 1px solid var(--theme-border);
+  border-radius: 10px;
+  font-size: 13.5px;
+  color: var(--theme-dark);
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.staff-search::placeholder {
+  color: var(--theme-muted);
+  opacity: 0.7;
+}
+
+.staff-select {
+  height: 42px;
+  padding: 0 36px 0 16px;
+  border: 1px solid var(--theme-border);
+  border-radius: 10px;
+  font-size: 13.5px;
+  color: var(--theme-body-text);
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23475569' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+
+/* Global Focus Highlights Ring Framework - Teal Pulse */
+.staff-search:focus,
+.staff-select:focus {
+  outline: none;
+  border-color: var(--theme-primary);
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+}
+
+/* ==========================================================================
+   CLEAN ANCHORED STABLE DATAGRID DATA-TABLE
+   ========================================================================== */
+.staff-table-wrapper {
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 1px solid var(--theme-border);
+  overflow: hidden;
+  box-shadow: 0 4px 25px rgba(15, 23, 42, 0.03);
+  margin-bottom: 20px;
+}
+
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.staff-table thead {
+  background-color: var(--theme-bg-layout);
+  border-bottom: 1px solid var(--theme-border);
+}
+
+.staff-table th {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--theme-body-text);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.staff-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: var(--theme-dark);
+  border-bottom: 1px solid var(--theme-border);
+}
+
+.staff-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.staff-table tbody tr:hover {
+  background-color: rgba(13, 148, 136, 0.02);
+}
+
+.td-muted {
+  color: var(--theme-muted) !important;
+}
+
+.td-name {
+  font-weight: 600;
+  color: var(--theme-dark);
+}
+
+.td-empty {
+  text-align: center;
+  color: var(--theme-muted);
+  padding: 64px 20px !important;
+  font-style: italic;
+}
+
+/* ==========================================================================
+   STATUS TAG BADGE MATRIX NODES
+   ========================================================================== */
+.staff-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.status-active {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: var(--theme-accent-green);
+  border: 1px solid rgba(16, 185, 129, 0.15);
+}
+
+.status-inactive {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: var(--theme-accent-amber);
+  border: 1px solid rgba(245, 158, 11, 0.15);
+}
+
+/* ==========================================================================
+   BUTTON NAVIGATION ACTION LINKS
+   ========================================================================== */
+.staff-actions {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.staff-btn {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+  color: var(--text-muted);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.staff-btn:hover {
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border-color: var(--primary-border);
+}
+
+.staff-btn.delete-btn { color: #ef4444; }
+.staff-btn.delete-btn:hover { background: #fef2f2; border-color: #fca5a5; }
+
+
+/* ==========================================================================
+   DATA TERMINAL FOOTER STRIP
+   ========================================================================== */
+.staff-footer p {
+  font-size: 13px;
+  color: var(--theme-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN CONTEXT CONSTRAINTS
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .staff-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .all-staff { padding: 24px; }
+  .staff-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .staff-toolbar {
+    flex-direction: column;
+  }
+  .staff-search {
+    max-width: 100%;
+  }
+  .staff-table-wrapper {
+    overflow-x: auto;
+  }
+}
+/* Modal */
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.4);
+  display: flex; align-items: center; justify-content: center; z-index: 1000;
+}
+.order-modal {
+  background: #fff; border-radius: 14px; padding: 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15); max-height: 90vh; overflow-y: auto;
+}
+.modal-actions { display: flex; gap: 10px; justify-content: flex-end; }

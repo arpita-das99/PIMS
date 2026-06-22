@@ -1,0 +1,133 @@
+/* ============================================
+   DELIVERY TRACKING - PROFESSIONAL TABLE VIEW
+   ============================================ */
+
+.delivery-tracking {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.dt-header {
+  margin-bottom: 28px;
+}
+
+.dt-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+}
+
+.dt-subtitle {
+  font-size: 14px;
+  color: #8a9bb0;
+  margin: 0;
+  font-weight: 500;
+}
+
+.dt-toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.dt-search {
+  flex: 1;
+  max-width: 400px;
+  padding: 12px 16px;
+  border: 1px solid #e2e8ed;
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  transition: all 0.2s;
+  background-color: #ffffff;
+}
+
+.dt-search:focus {
+  outline: none;
+  border-color: #4a90d9;
+  box-shadow: 0 0 0 3px rgba(74, 144, 217, 0.1);
+}
+
+.dt-table-wrapper {
+  background-color: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2e8ed;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.dt-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dt-table thead {
+  background-color: #f8fafb;
+  border-bottom: 2px solid #e2e8ed;
+}
+
+.dt-table th {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dt-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #2c3e50;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.dt-table tbody tr {
+  transition: background-color 0.15s;
+}
+
+.dt-table tbody tr:hover {
+  background-color: #f8fafb;
+}
+
+.dt-status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-transit {
+  background-color: #e6f7ff;
+  color: #1890ff;
+}
+
+.status-delivered {
+  background-color: #f6ffed;
+  color: #52c41a;
+}
+
+.status-preparing {
+  background-color: #fffbe6;
+  color: #faad14;
+}
+
+.status-cancelled {
+  background-color: #fff1f0;
+  color: #f5222d;
+}
+
+@media (max-width: 768px) {
+  .dt-toolbar {
+    flex-direction: column;
+  }
+  
+  .dt-search {
+    max-width: 100%;
+  }
+}

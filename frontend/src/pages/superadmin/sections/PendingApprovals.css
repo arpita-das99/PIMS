@@ -1,0 +1,133 @@
+/* ==============================================
+   PENDING APPROVALS — UNIFIED PALETTE
+   ============================================== */
+
+.pending-approvals {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.pa-header {
+  margin-bottom: 28px;
+}
+
+.pa-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 6px 0;
+  letter-spacing: -0.03em;
+}
+
+.pa-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 0;
+  font-weight: 400;
+}
+
+.pa-table-wrapper {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.pa-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pa-table thead {
+  background-color: var(--bg-main);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.pa-table th {
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.pa-table td {
+  padding: 15px 20px;
+  font-size: 13.5px;
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.pa-table tbody tr {
+  transition: background-color 0.15s;
+}
+
+.pa-table tbody tr:hover {
+  background-color: var(--bg-main);
+}
+
+.td-muted {
+  color: var(--text-muted) !important;
+  font-size: 13px !important;
+}
+
+.td-name {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.pa-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.approve-btn,
+.reject-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.approve-btn {
+  background-color: var(--secondary-light);
+  color: var(--secondary);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.approve-btn:hover {
+  background-color: var(--secondary);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+}
+
+.reject-btn {
+  background-color: rgba(239, 68, 68, 0.06);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.reject-btn:hover {
+  background-color: #ef4444;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+}
+
+@media (max-width: 768px) {
+  .pa-actions {
+    flex-direction: column;
+  }
+  .approve-btn,
+  .reject-btn {
+    width: 100%;
+  }
+}

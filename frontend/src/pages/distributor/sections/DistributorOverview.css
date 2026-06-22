@@ -1,0 +1,412 @@
+/* ==========================================================================
+   DISTRIBUTOR OVERVIEW - HIGH-END PROFESSIONAL WORKSPACE
+   ========================================================================== */
+
+/* Chart.js wrapper */
+.dist-chartjs-wrap {
+  position: relative;
+  height: 160px;
+  width: 100%;
+}
+
+.dist-overview {
+  max-width: 1600px;
+  margin: 0 auto;
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   GREETING & WORKSPACE HERO BANNER
+   ========================================================================== */
+.dist-overview-greeting {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  padding: 32px 40px;
+  background: linear-gradient(135deg, #0b6e65 0%, #0f172a 100%);
+  border-radius: var(--radius-xl, 16px);
+  box-shadow: 0 10px 30px rgba(13, 148, 136, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ambient structural glow inside the hero banner */
+.dist-overview-greeting::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.dist-greeting-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.03em;
+}
+
+.dist-greeting-sub {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+  margin: 0;
+  font-weight: 400;
+}
+
+.dist-greeting-date {
+  font-size: 13px;
+  color: #ffffff;
+  font-weight: 600;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 10px 18px;
+  border-radius: var(--radius-md, 8px);
+  backdrop-filter: blur(12px);
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================================================
+   STATISTIC KPI CARDS (PALETTE OPTIMIZED)
+   ========================================================================== */
+.dist-overview-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.dist-stat-card {
+  background-color: var(--bg-card, #ffffff);
+  border-radius: var(--radius-xl, 16px);
+  padding: 24px;
+  box-shadow: var(--shadow-sm, 0 2px 8px rgba(0,0,0,0.04));
+  border: 1px solid var(--border-color, #e2e8ed);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dist-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md, 0 8px 24px rgba(0,0,0,0.08));
+  border-color: rgba(13, 148, 136, 0.2);
+}
+
+.dist-stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dist-stat-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-light, #8a9bb0);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+}
+
+.dist-stat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md, 8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+/* Systemic Contextual Visual Accents */
+.stat-teal .dist-stat-icon   { background-color: var(--primary-light, #e6fffb); color: var(--primary, #0d9488); }
+.stat-green .dist-stat-icon  { background-color: var(--secondary-light, #f6ffed); color: var(--secondary, #10b981); }
+.stat-indigo .dist-stat-icon { background-color: var(--accent-light, #eef2ff); color: var(--accent, #6366f1); }
+.stat-red .dist-stat-icon    { background-color: rgba(244, 63, 94, 0.06); color: #f43f5e; }
+.stat-amber .dist-stat-icon  { background-color: rgba(245, 158, 11, 0.06); color: #f59e0b; }
+
+.dist-stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-dark, #2c3e50);
+  margin: 0 0 4px 0;
+  letter-spacing: -0.04em;
+}
+
+.dist-stat-sub {
+  font-size: 13px;
+  color: var(--text-light, #8a9bb0);
+  margin: 0 0 16px 0;
+  font-weight: 500;
+}
+
+.dist-stat-trend {
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dist-stat-trend.up { color: var(--secondary, #10b981); }
+.dist-stat-trend.down { color: #f43f5e; }
+
+/* ==========================================================================
+   SECONDARY BOTTOM INTERFACE MATRIX 
+   ========================================================================== */
+.dist-overview-bottom {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 24px;
+}
+
+.dist-overview-card {
+  background-color: var(--bg-card, #ffffff);
+  border-radius: var(--radius-xl, 16px);
+  padding: 28px;
+  box-shadow: var(--shadow-sm, 0 2px 8px rgba(0,0,0,0.04));
+  border: 1px solid var(--border-color, #e2e8ed);
+}
+
+.dist-overview-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color, #e2e8ed);
+}
+
+.dist-overview-card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark, #2c3e50);
+  margin: 0 0 2px 0;
+  letter-spacing: -0.01em;
+}
+
+.dist-overview-card-sub {
+  font-size: 12px;
+  color: var(--text-light, #8a9bb0);
+  margin: 0;
+  font-weight: 400;
+}
+
+.dist-card-view-all {
+  background: none;
+  border: 1px solid var(--border-color, #e2e8ed);
+  color: var(--text-muted, #64748b);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: var(--radius-md, 8px);
+  transition: all 0.2s;
+}
+
+.dist-card-view-all:hover {
+  background-color: var(--primary-light, #e6fffb);
+  color: var(--primary, #0d9488);
+  border-color: var(--primary, #0d9488);
+}
+
+/* ==========================================================================
+   SYSTEM ACTIVITY TIMELINE
+   ========================================================================== */
+.dist-activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dist-activity-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: var(--radius-md, 8px);
+  transition: background-color 0.15s ease;
+}
+
+.dist-activity-item:hover {
+  background-color: var(--bg-main, #f8fafb);
+}
+
+.dist-activity-left-block {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dist-activity-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Reusing standard pipeline indicator colors */
+.dist-activity-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.dist-activity-action {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-dark, #2c3e50);
+  margin: 0 0 2px 0;
+}
+
+.dist-activity-detail {
+  font-size: 12px;
+  color: var(--text-muted, #64748b);
+  margin: 0;
+}
+
+.dist-activity-time {
+  font-size: 12px;
+  color: var(--text-light, #8a9bb0);
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   SIDE ACTION WRAPPERS
+   ========================================================================== */
+.dist-overview-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dist-quick-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.dist-quick-action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+  background-color: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-color, #e2e8ed);
+  border-radius: var(--radius-lg, 12px);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dist-quick-action-btn:hover {
+  background-color: var(--bg-card, #ffffff);
+  border-color: rgba(13, 148, 136, 0.3);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md, 0 8px 24px rgba(0,0,0,0.08));
+}
+
+.dist-qa-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md, 8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.dist-qa-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted, #64748b);
+  transition: color 0.2s ease;
+}
+
+.dist-quick-action-btn:hover .dist-qa-label {
+  color: var(--text-dark, #2c3e50);
+}
+
+/* ==========================================================================
+   DELIVERY CRITICAL HEALTH MATRIX
+   ========================================================================== */
+.dist-delivery-status {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.dist-health-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.dist-health-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted, #64748b);
+  min-width: 100px;
+}
+
+.dist-health-bar-wrap {
+  flex: 1;
+  height: 8px;
+  background-color: var(--bg-main, #f8fafb);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.dist-health-bar {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dist-health-pct {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dark, #2c3e50);
+  min-width: 44px;
+  text-align: right;
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================================================
+   MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 1400px) {
+  .dist-overview-bottom {
+    grid-template-columns: 1fr;
+  }
+  .dist-overview-right-col {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dist-overview-greeting {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 28px;
+    gap: 20px;
+  }
+  .dist-overview-stats {
+    grid-template-columns: 1fr;
+  }
+  .dist-overview-right-col {
+    grid-template-columns: 1fr;
+  }
+  .dist-quick-actions {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

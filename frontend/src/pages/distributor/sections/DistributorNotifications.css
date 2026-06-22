@@ -1,0 +1,93 @@
+.dist-notifications { padding: 0; }
+.dn-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; }
+.dn-subtitle { color: #64748b; font-size: 13px; margin: 0; }
+.dn-header-actions { display: flex; gap: 8px; }
+
+.dn-btn-secondary, .dn-btn-markall, .dn-btn-seed {
+  display: flex; align-items: center; gap: 6px; padding: 8px 14px;
+  border-radius: 8px; font-size: 13px; cursor: pointer; border: 1px solid #e2e8f0;
+}
+.dn-btn-secondary { background: #f1f5f9; color: #475569; }
+.dn-btn-markall { background: #ecfdf5; color: #059669; border-color: #a7f3d0; }
+.dn-btn-seed { background: #0f172a; color: #fff; border-color: #0f172a; }
+.dn-btn-seed:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.dn-summary-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
+.dn-summary-card {
+  background: #fff; border: 1px solid #e2e8f0; border-radius: 14px;
+  padding: 18px 20px; display: flex; align-items: center; gap: 14px;
+  border-left: 4px solid transparent;
+}
+.dn-card-purple { border-left-color: #8b5cf6; color: #8b5cf6; }
+.dn-card-blue { border-left-color: #3b82f6; color: #3b82f6; }
+.dn-card-slate { border-left-color: #64748b; color: #64748b; }
+.dn-summary-label { font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.5px; margin: 0 0 4px; }
+.dn-summary-value { font-size: 22px; font-weight: 700; color: #0f172a; margin: 0; }
+.dn-summary-new { font-size: 12px; font-weight: 500; color: #ef4444; margin-left: 4px; }
+
+.dn-tabs { display: flex; gap: 6px; margin-bottom: 16px; flex-wrap: wrap; }
+.dn-tab {
+  padding: 7px 14px; border: 1px solid #e2e8f0; border-radius: 8px;
+  background: #fff; font-size: 13px; color: #64748b; cursor: pointer;
+  display: flex; align-items: center; gap: 6px;
+}
+.dn-tab.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+.dn-badge {
+  background: #ef4444; color: #fff; border-radius: 10px;
+  padding: 1px 6px; font-size: 10px; font-weight: 700;
+}
+
+.dn-list-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; }
+.dn-item {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  padding: 16px 20px; border-bottom: 1px solid #f1f5f9; transition: background 0.15s;
+}
+.dn-item:last-child { border-bottom: none; }
+.dn-item:hover { background: #f8fafc; }
+.dn-item.unread { background: #f0f9ff; border-left: 3px solid #3b82f6; }
+.dn-item.unread:hover { background: #e0f2fe; }
+
+.dn-item-left { display: flex; gap: 14px; flex: 1; }
+.dn-icon-wrap {
+  width: 38px; height: 38px; border-radius: 10px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+}
+.notif-dist-pharmacy { background: #ede9fe; color: #7c3aed; }
+.notif-dist-order { background: #dbeafe; color: #1d4ed8; }
+.notif-dist-general, .notif-dist-info { background: #f1f5f9; color: #64748b; }
+
+.dn-item-body { flex: 1; }
+.dn-item-top { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.dn-sender { font-weight: 600; font-size: 13px; color: #1e293b; }
+.dn-type-badge {
+  padding: 2px 8px; border-radius: 20px; font-size: 11px; font-weight: 600;
+}
+.notif-dist-pharmacy.dn-type-badge { background: #ede9fe; color: #7c3aed; }
+.notif-dist-order.dn-type-badge { background: #dbeafe; color: #1d4ed8; }
+.notif-dist-general.dn-type-badge, .notif-dist-info.dn-type-badge { background: #f1f5f9; color: #64748b; }
+.dn-unread-dot { width: 7px; height: 7px; border-radius: 50%; background: #3b82f6; display: inline-block; }
+.dn-message { font-size: 13px; color: #475569; margin: 0 0 6px; line-height: 1.5; }
+.dn-time { font-size: 11px; color: #94a3b8; }
+
+.dn-item-actions { display: flex; gap: 6px; align-items: flex-start; padding-top: 2px; }
+.dn-action-btn {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+  color: var(--text-muted);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dn-read-btn { color: #22c55e; }
+.dn-read-btn:hover { background: #f0fdf4; border-color: #86efac; }
+.dn-delete-btn { color: #ef4444; }
+.dn-delete-btn:hover { background: #fef2f2; border-color: #fca5a5; }
+
+.dn-empty { text-align: center; padding: 48px; color: #94a3b8; }
+.dn-empty p { margin: 10px 0 0; font-size: 13px; }

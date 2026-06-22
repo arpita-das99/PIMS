@@ -1,0 +1,139 @@
+/* ==============================================
+   ALL PHARMACIES — UNIFIED PALETTE
+   ============================================== */
+
+.all-pharmacies {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.ap-header {
+  margin-bottom: 28px;
+}
+
+.ap-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 6px 0;
+  letter-spacing: -0.03em;
+}
+
+.ap-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 0;
+  font-weight: 400;
+}
+
+.ap-toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.ap-search {
+  flex: 1;
+  max-width: 400px;
+  padding: 11px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  transition: all 0.2s;
+  background-color: var(--bg-card);
+  color: var(--text-dark);
+}
+
+.ap-search:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-border);
+}
+
+.ap-table-wrapper {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.ap-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ap-table thead {
+  background-color: var(--bg-main);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.ap-table th {
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.ap-table td {
+  padding: 15px 20px;
+  font-size: 13.5px;
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.ap-table tbody tr {
+  transition: background-color 0.15s;
+}
+
+.ap-table tbody tr:hover {
+  background-color: var(--bg-main);
+}
+
+.td-muted {
+  color: var(--text-muted) !important;
+  font-size: 13px !important;
+}
+
+.td-name {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.td-count {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.ap-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-active {
+  background-color: var(--secondary-light);
+  color: var(--secondary);
+}
+
+.status-inactive {
+  background-color: rgba(239, 68, 68, 0.06);
+  color: #ef4444;
+}
+
+@media (max-width: 768px) {
+  .ap-toolbar {
+    flex-direction: column;
+  }
+  .ap-search {
+    max-width: 100%;
+  }
+}

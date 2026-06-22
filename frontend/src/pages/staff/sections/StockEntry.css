@@ -1,0 +1,44 @@
+/* ============================================
+   STOCK ENTRY - PROFESSIONAL FORM
+   ============================================ */
+
+.stock-entry {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.se-header {
+  margin-bottom: 28px;
+}
+
+.se-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+}
+
+.se-subtitle {
+  font-size: 14px;
+  color: #8a9bb0;
+  margin: 0;
+  font-weight: 500;
+}
+
+.se-form {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  border: 1px solid #e2e8ed;
+}
+.required { color: #ef4444; }
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 768px) {
+  .se-form {
+    padding: 24px 20px;
+  }
+}

@@ -1,0 +1,238 @@
+/* ============================================
+   PHARMACY REQUESTS - PROFESSIONAL TABLE VIEW
+   ============================================ */
+
+.pharmacy-requests {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.pr-header {
+  margin-bottom: 28px;
+}
+
+.pr-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+}
+
+.pr-subtitle {
+  font-size: 14px;
+  color: #8a9bb0;
+  margin: 0;
+  font-weight: 500;
+}
+
+.pr-table-wrapper {
+  background-color: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2e8ed;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.pr-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pr-table thead {
+  background-color: #f8fafb;
+  border-bottom: 2px solid #e2e8ed;
+}
+
+.pr-table th {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pr-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #2c3e50;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.pr-table tbody tr {
+  transition: background-color 0.15s;
+}
+
+.pr-table tbody tr:hover {
+  background-color: #f8fafb;
+}
+
+.pr-status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-requested {
+  background-color: #fff7e6;
+  color: #fa8c16;
+}
+
+.status-approved {
+  background-color: #f6ffed;
+  color: #52c41a;
+}
+
+@media (max-width: 768px) {
+  .pr-table {
+    font-size: 13px;
+  }
+  
+  .pr-table th,
+  .pr-table td {
+    padding: 12px 14px;
+  }
+}
+
+/* Updated PharmacyRequests styles */
+.pr-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #94a3b8;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.pr-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.pr-stat-card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  padding: 16px 20px;
+}
+
+.pr-stat-label { font-size: 12px; color: #94a3b8; font-weight: 600; text-transform: uppercase; }
+.pr-stat-value { font-size: 24px; font-weight: 700; color: #0f172a; margin: 4px 0; }
+.pr-stat-sub { font-size: 12px; color: #94a3b8; }
+
+.pr-toolbar { margin-bottom: 16px; }
+.pr-search {
+  padding: 9px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 13px;
+  width: 280px;
+  outline: none;
+  color: #334155;
+}
+.pr-search:focus { border-color: #3b82f6; }
+
+.td-empty { text-align: center; padding: 30px; color: #94a3b8; font-size: 13px; }
+
+.pr-action-btns {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.pr-accept-btn,
+.pr-reject-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.15s;
+}
+
+.pr-accept-btn {
+  background: #f0fdf4;
+  color: #16a34a;
+  border-color: #86efac;
+}
+.pr-accept-btn:hover:not(:disabled) { background: #dcfce7; }
+
+.pr-reject-btn {
+  background: #fef2f2;
+  color: #dc2626;
+  border-color: #fca5a5;
+}
+.pr-reject-btn:hover:not(:disabled) { background: #fee2e2; }
+
+.pr-accept-btn:disabled,
+.pr-reject-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.status-rejected { background: #fee2e2; color: #dc2626; }
+
+/* ── Link Requests card ── */
+.pr-link-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #7c3aed;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.pr-link-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #7c3aed;
+  background: #faf5ff;
+  border-bottom: 1px solid #ede9fe;
+}
+.pr-link-badge {
+  background: #7c3aed;
+  color: #fff;
+  border-radius: 10px;
+  padding: 1px 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.pr-link-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid #f1f5f9;
+  gap: 16px;
+}
+.pr-link-item:last-child { border-bottom: none; }
+.pr-link-name { font-size: 14px; font-weight: 600; color: #1e293b; margin: 0 0 3px; }
+.pr-link-meta { font-size: 12px; color: #94a3b8; margin: 0; }
+.pr-link-info { flex: 1; }
+
+.pr-section-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 10px;
+  margin-top: 4px;
+}
+
+.status-shipped {
+  background-color: #ede9fe;
+  color: #7c3aed;
+}

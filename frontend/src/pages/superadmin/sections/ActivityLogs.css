@@ -1,0 +1,16 @@
+/* ACTIVITY LOGS — UNIFIED PALETTE */
+.activity-logs { max-width: 1600px; margin: 0 auto; }
+.al-header { margin-bottom: 28px; }
+.al-title { font-size: 24px; font-weight: 700; color: var(--text-dark); margin: 0 0 6px 0; letter-spacing: -0.03em; }
+.al-subtitle { font-size: 14px; color: var(--text-muted); margin: 0; font-weight: 400; }
+.al-toolbar { display: flex; gap: 12px; margin-bottom: 24px; }
+.al-search { flex: 1; max-width: 400px; padding: 11px 16px; border: 1px solid var(--border-color); border-radius: var(--radius-md); font-size: 14px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; transition: all 0.2s; background-color: var(--bg-card); color: var(--text-dark); }
+.al-search:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-border); }
+.al-table-wrapper { background-color: var(--bg-card); border-radius: var(--radius-xl); border: 1px solid var(--border-color); overflow: hidden; box-shadow: var(--shadow-sm); }
+.al-table { width: 100%; border-collapse: collapse; }
+.al-table thead { background-color: var(--bg-main); border-bottom: 1px solid var(--border-color); }
+.al-table th { padding: 14px 20px; text-align: left; font-size: 11px; font-weight: 700; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em; }
+.al-table td { padding: 15px 20px; font-size: 13.5px; color: var(--text-dark); border-bottom: 1px solid var(--border-color); }
+.al-table tbody tr { transition: background-color 0.15s; }
+.al-table tbody tr:hover { background-color: var(--bg-main); }
+@media (max-width: 768px) { .al-toolbar { flex-direction: column; } .al-search { max-width: 100%; } }

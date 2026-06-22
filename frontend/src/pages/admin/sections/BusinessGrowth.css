@@ -1,0 +1,353 @@
+/* ==========================================================================
+   BUSINESS GROWTH SECTION — Redesigned
+   ========================================================================== */
+
+.business-growth-page {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Header ── */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.page-header p {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-actions select {
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  background: var(--bg-card);
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.header-actions select:hover { border-color: var(--primary); }
+
+/* ── Stats ── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.stats-grid .stat-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stats-grid .stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(13, 148, 136, 0.2);
+}
+
+.stats-grid .stat-card h4 {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+}
+
+.stats-grid .stat-card h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-dark);
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+
+.stats-grid .stat-card span {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--secondary);
+}
+
+/* ── Layout Grids ── */
+.main-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+/* ── Cards ── */
+.chart-card, .table-card, .insight-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.card-header h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.card-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--primary-light);
+  border: 1px solid var(--primary-border);
+  padding: 4px 11px;
+  border-radius: 100px;
+}
+
+/* ── Revenue Line Chart ── */
+.revenue-line-chart-wrap {
+  height: 260px;
+  padding-top: 4px;
+}
+
+/* ── Revenue Trend Bars (legacy) ── */
+.revenue-trend-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 4px;
+}
+
+.revenue-trend-row {
+  display: grid;
+  grid-template-columns: 110px 1fr 90px;
+  align-items: center;
+  gap: 14px;
+}
+
+.revenue-trend-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* Track — noticeably visible */
+.percent-bar-track {
+  flex: 1;
+  height: 10px;
+  background: #e8f0fe;
+  border-radius: 100px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Fill — solid, vibrant */
+.percent-bar-fill {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  min-width: 6px;
+}
+
+.revenue-trend-amount {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: right;
+}
+
+.revenue-trend-row.predicted-row .revenue-trend-label {
+  font-style: italic;
+  color: var(--primary);
+}
+
+.revenue-trend-row.predicted-row .percent-bar-fill {
+  background: linear-gradient(90deg, #34d399, #10b981) !important;
+  opacity: 0.9;
+}
+
+/* ── Top Medicines ── */
+.medicine-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.medicine-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  transition: all 0.2s;
+}
+
+.medicine-item:hover {
+  border-color: var(--primary-border);
+  background: var(--primary-light);
+  transform: translateX(3px);
+}
+
+.medicine-item h4 {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin: 0 0 3px;
+}
+
+.medicine-item p {
+  font-size: 11.5px;
+  color: var(--text-light);
+  margin: 0;
+}
+
+.medicine-item > span {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* ── Category Sales Bars ── */
+.category-sales-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 4px;
+}
+
+.category-sale-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.category-sale-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-sale-info span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.category-sale-info strong {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.category-sale-bar-wrap {
+  height: 10px;
+  background: #e8f0fe;
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.category-sale-bar {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 0.6s ease;
+}
+
+.category-sale-bar.bar-teal   { background: linear-gradient(90deg, #0d9488, #14b8a6); }
+.category-sale-bar.bar-green  { background: linear-gradient(90deg, #059669, #10b981); }
+.category-sale-bar.bar-indigo { background: linear-gradient(90deg, #4f46e5, #818cf8); }
+.category-sale-bar.bar-amber  { background: linear-gradient(90deg, #d97706, #fbbf24); }
+
+/* ── AI Insights Card ── */
+.insight-card {
+  background: linear-gradient(145deg, #f0fdf4, #f8fffd);
+  border: 1px solid rgba(16,185,129,0.2);
+}
+
+.insight-card .card-header h3 {
+  color: #065f46;
+}
+
+.insight-card ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.insight-card li {
+  font-size: 13.5px;
+  color: #374151;
+  line-height: 1.6;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  background: rgba(255,255,255,0.8);
+  border: 1px solid rgba(16,185,129,0.15);
+  border-radius: var(--radius-md);
+}
+
+.insight-card li::before {
+  content: none;
+}
+
+.insight-icon {
+  color: var(--secondary);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── Responsiveness ── */
+@media (max-width: 1100px) {
+  .main-grid, .bottom-grid { grid-template-columns: 1fr; }
+}

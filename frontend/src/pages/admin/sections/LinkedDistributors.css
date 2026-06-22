@@ -1,0 +1,444 @@
+/* ============================================
+   LINKED DISTRIBUTORS
+   ENTERPRISE DASHBOARD THEME
+   ============================================ */
+
+.linked-distributors {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ============================================
+   PAGE HEADER
+   ============================================ */
+
+.dist-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+/* Supplier Analytics Chart */
+.dist-chart-card {
+  background: var(--bg-card, #fff);
+  border-radius: 16px;
+  border: 1px solid var(--border, #e2e8f0);
+  padding: 24px;
+}
+.dist-chart-header { margin-bottom: 16px; }
+.dist-chart-title { font-size: 15px; font-weight: 700; color: var(--text-dark, #0f172a); margin: 0 0 4px 0; }
+.dist-chart-subtitle { font-size: 12.5px; color: var(--text-light, #94a3b8); margin: 0; }
+.dist-chart-wrap { height: 240px; }
+
+.dist-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-dark);
+  letter-spacing: -0.03em;
+  margin: 4px 0;
+}
+
+.dist-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* ============================================
+   BUTTON
+   ============================================ */
+
+.dist-add-btn {
+  height: 46px;
+  padding: 0 22px;
+
+  border: none;
+  border-radius: var(--radius-md);
+
+  background:
+    linear-gradient(
+      135deg,
+      #0d9488,
+      #14b8a6
+    );
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dist-add-btn:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 10px 22px rgba(13,148,136,0.22);
+}
+
+/* ============================================
+   STATS GRID
+   ============================================ */
+
+.dist-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.dist-stat-card {
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+
+  padding: 24px;
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dist-stat-card:hover {
+  transform: translateY(-2px);
+
+  box-shadow: var(--shadow-md);
+}
+
+.dist-stat-label {
+  font-size: 11px;
+  font-weight: 700;
+
+  color: var(--text-light);
+
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+
+  margin-bottom: 10px;
+}
+
+.dist-stat-value {
+  font-size: 32px;
+  font-weight: 700;
+
+  color: var(--text-dark);
+
+  letter-spacing: -0.04em;
+
+  margin-bottom: 6px;
+}
+
+.dist-stat-value.green {
+  color: #10b981;
+}
+
+.dist-stat-value.red {
+  color: #ef4444;
+}
+
+.dist-stat-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ============================================
+   FORM CARD
+   ============================================ */
+
+.dist-form-card {
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+
+  padding: 32px;
+
+  box-shadow: var(--shadow-sm);
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dist-form-title {
+  font-size: 18px;
+  font-weight: 700;
+
+  color: var(--text-dark);
+}
+
+.dist-form-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+
+  margin-top: 4px;
+}
+
+/* ============================================
+   TOOLBAR
+   ============================================ */
+
+.dist-toolbar {
+  display: flex;
+  gap: 16px;
+}
+
+.dist-search,
+.dist-select {
+  height: 48px;
+
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+
+  background: var(--bg-card);
+
+  padding: 0 16px;
+
+  font-size: 14px;
+  color: var(--text-dark);
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dist-search {
+  flex: 1;
+}
+
+.dist-search:focus,
+.dist-select:focus {
+  border-color: var(--primary);
+
+  box-shadow:
+    0 0 0 4px rgba(13,148,136,0.08);
+}
+
+.dist-select {
+  min-width: 180px;
+
+  cursor: pointer;
+}
+
+/* ============================================
+   TABLE
+   ============================================ */
+
+.dist-table-wrapper {
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+
+  overflow: hidden;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.dist-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dist-table thead {
+  background: #f8fafc;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dist-table th {
+  padding: 18px 20px;
+
+  text-align: left;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  color: var(--text-light);
+
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.dist-table td {
+  padding: 18px 20px;
+
+  border-bottom: 1px solid #f1f5f9;
+
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.dist-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.dist-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* ============================================
+   TABLE CONTENT
+   ============================================ */
+
+.td-name {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.td-muted {
+  color: var(--text-muted);
+}
+
+.td-count {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.td-empty {
+  text-align: center;
+  padding: 40px !important;
+
+  color: var(--text-light);
+}
+
+/* ============================================
+   STATUS BADGES
+   ============================================ */
+
+.dist-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 12px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-active {
+  background: rgba(16,185,129,0.08);
+  color: #10b981;
+}
+
+.status-inactive {
+  background: rgba(239,68,68,0.08);
+  color: #ef4444;
+}
+
+/* ============================================
+   ACTIONS
+   ============================================ */
+
+.dist-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.dist-btn {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+  color: var(--text-muted);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dist-btn:hover {
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border-color: var(--primary-border);
+}
+
+.dist-btn.delete-btn { color: #ef4444; }
+.dist-btn.delete-btn:hover { background: #fef2f2; border-color: #fca5a5; }
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+.dist-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.dist-footer p {
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+/* ============================================
+   LINK REQUEST SELECT
+   ============================================ */
+
+.dist-user-select {
+  width: 100%;
+  cursor: pointer;
+  appearance: auto;
+}
+
+.dist-user-select option:disabled {
+  color: #94a3b8;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+
+  .dist-page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .dist-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dist-toolbar {
+    flex-direction: column;
+  }
+
+  .dist-select {
+    width: 100%;
+  }
+
+  .dist-form-card {
+    padding: 24px;
+  }
+
+  .dist-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .dist-table {
+    min-width: 900px;
+  }
+
+}

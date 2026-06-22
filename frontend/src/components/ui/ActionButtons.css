@@ -1,0 +1,69 @@
+/* ==========================================================================
+   COMMON ACTION BUTTON SYSTEM
+   Shape matches the inventory action button: 32×32, radius-md
+   ========================================================================== */
+
+.action-btn,
+.action-btn-icon,
+.notif-action-btn,
+.sn-action-btn,
+.dn-action-btn,
+.inv-action-btn {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+  color: var(--text-muted);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Default hover — teal (inventory style) */
+.action-btn:hover,
+.action-btn-icon:hover {
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border-color: var(--primary-border);
+}
+
+/* ── Read / mark-as-read ─────────────────────────────────────── */
+.read-btn,
+.notif-action-btn.read-btn,
+.sn-read-btn,
+.dn-read-btn {
+  color: #22c55e;
+}
+
+.read-btn:hover,
+.notif-action-btn.read-btn:hover,
+.sn-read-btn:hover,
+.dn-read-btn:hover,
+.inv-mark-paid:hover {
+  background: #f0fdf4;
+  border-color: #86efac;
+  color: #22c55e;
+}
+
+/* ── Delete ──────────────────────────────────────────────────── */
+.delete-btn,
+.notif-action-btn.delete-btn,
+.sn-delete-btn,
+.dn-delete-btn,
+.inv-delete {
+  color: #ef4444;
+}
+
+.notif-action-btn.delete-btn:hover { background: #fef2f2; border-color: #fca5a5; }
+
+.delete-btn:hover,
+.sn-delete-btn:hover,
+.dn-delete-btn:hover,
+.inv-delete:hover {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #ef4444;
+}

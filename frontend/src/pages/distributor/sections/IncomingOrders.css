@@ -1,0 +1,240 @@
+/* ============================================
+   INCOMING ORDERS - PROFESSIONAL TABLE VIEW
+   ============================================ */
+
+.incoming-orders {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.io-header {
+  margin-bottom: 20px;
+}
+
+.io-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.io-stat-card {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  padding: 14px 16px;
+}
+
+.io-stat-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0 0 4px;
+}
+
+.io-stat-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.io-stat-pending   { color: #fa8c16; }
+.io-stat-approved  { color: #3b82f6; }
+.io-stat-shipped   { color: #7c3aed; }
+.io-stat-delivered { color: #16a34a; }
+.io-stat-cancelled { color: #dc2626; }
+
+.io-action-btns {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.io-accept-btn,
+.io-reject-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.15s;
+}
+
+.io-accept-btn {
+  background: #f0fdf4;
+  color: #16a34a;
+  border-color: #86efac;
+}
+.io-accept-btn:hover:not(:disabled) { background: #dcfce7; }
+
+.io-reject-btn {
+  background: #fef2f2;
+  color: #dc2626;
+  border-color: #fca5a5;
+}
+.io-reject-btn:hover:not(:disabled) { background: #fee2e2; }
+
+.io-accept-btn:disabled,
+.io-reject-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.io-progress-btn {
+  font-size: 12px;
+  padding: 5px 12px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 600;
+  transition: all 0.15s;
+}
+.io-progress-btn:hover:not(:disabled) { background: #e2e8f0; }
+.io-progress-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.io-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+}
+
+.io-subtitle {
+  font-size: 14px;
+  color: #8a9bb0;
+  margin: 0;
+  font-weight: 500;
+}
+
+.io-toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.io-search {
+  flex: 1;
+  max-width: 400px;
+  padding: 12px 16px;
+  border: 1px solid #e2e8ed;
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  transition: all 0.2s;
+  background-color: #ffffff;
+}
+
+.io-search:focus {
+  outline: none;
+  border-color: #4a90d9;
+  box-shadow: 0 0 0 3px rgba(74, 144, 217, 0.1);
+}
+
+.io-table-wrapper {
+  background-color: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2e8ed;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.io-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.io-table thead {
+  background-color: #f8fafb;
+  border-bottom: 2px solid #e2e8ed;
+}
+
+.io-table th {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.io-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #2c3e50;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.io-table tbody tr {
+  transition: background-color 0.15s;
+}
+
+.io-table tbody tr:hover {
+  background-color: #f8fafb;
+}
+
+.td-muted {
+  color: #8a9bb0 !important;
+  font-size: 13px !important;
+}
+
+.td-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.td-count {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.io-status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-pending {
+  background-color: #fff7e6;
+  color: #fa8c16;
+}
+
+.status-approved {
+  background-color: #eff6ff;
+  color: #3b82f6;
+}
+
+.status-shipped {
+  background-color: #f5f3ff;
+  color: #7c3aed;
+}
+
+.status-delivered {
+  background-color: #f6ffed;
+  color: #52c41a;
+}
+
+.status-cancelled {
+  background-color: #fff1f0;
+  color: #f5222d;
+}
+
+@media (max-width: 768px) {
+  .io-toolbar {
+    flex-direction: column;
+  }
+  
+  .io-search {
+    max-width: 100%;
+  }
+}

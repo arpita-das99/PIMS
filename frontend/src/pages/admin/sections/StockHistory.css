@@ -1,0 +1,264 @@
+/* ==========================================================================
+   STOCK HISTORY - PREMIUM REAL-TIME LEDGER AUDIT INTERFACE STYLE SHEET
+   ========================================================================== */
+
+.stock-history {
+  max-width: 1600px;
+  margin: 0 auto;
+  animation: fadeIn Ledger 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stock-history-header {
+  margin-bottom: 32px;
+}
+
+.stock-history-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 4px 0;
+  letter-spacing: -0.02em;
+}
+
+.stock-history-sub {
+  font-size: 13.5px;
+  color: var(--text-light);
+  margin: 0;
+  font-weight: 400;
+}
+
+/* ==========================================================================
+   FILTER MATRICES INTEGRATION DYNAMICS
+   ========================================================================== */
+.stock-history-filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.sh-search-wrapper,
+.sh-select-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.sh-search-wrapper { flex: 1; max-width: 440px; }
+
+.sh-search-icon,
+.sh-filter-icon {
+  position: absolute;
+  left: 16px;
+  color: var(--text-light);
+  pointer-events: none;
+}
+
+.sh-search {
+  width: 100%;
+  padding: 12px 16px 12px 44px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  color: var(--text-dark);
+  transition: all 0.2s ease;
+  background-color: var(--bg-card);
+}
+
+.sh-search:focus {
+  outline: none;
+  border-color: var(--primary-border);
+  box-shadow: 0 0 0 4px var(--primary-light);
+}
+
+.sh-select {
+  padding: 12px 24px 12px 42px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  color: var(--text-dark);
+  background-color: var(--bg-card);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  appearance: none;
+}
+
+.sh-select:focus {
+  outline: none;
+  border-color: var(--primary-border);
+  box-shadow: 0 0 0 4px var(--primary-light);
+}
+
+/* ==========================================================================
+   AUDIT SHEET LEDGER GRID SHELL
+   ========================================================================== */
+.sh-table-wrapper {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  overflow-x: auto;
+  box-shadow: var(--shadow-sm);
+}
+
+.sh-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.sh-table th {
+  padding: 16px 24px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--bg-main);
+}
+
+.sh-table td {
+  padding: 16px 24px;
+  font-size: 13.5px;
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.sh-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.sh-table tbody tr:hover {
+  background-color: var(--bg-main);
+}
+
+/* Cell Overrides */
+.td-muted {
+  color: var(--text-muted) !important;
+}
+
+.td-name {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.td-dark {
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.batch-pill {
+  display: inline-flex;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-family: monospace, monospace;
+}
+
+/* Time Block Stackers */
+.date-block {
+  display: block;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+.time-block {
+  display: block;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.td-note {
+  color: var(--text-light);
+  font-size: 13px;
+  max-width: 320px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.td-empty {
+  text-align: center;
+  color: var(--text-light);
+  padding: 60px 24px !important;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   MUTATION VARIANCE CONTROL ENGINES (QUANTITY DELTA & BADGES)
+   ========================================================================== */
+.sh-type-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.sh-type-badge.sh-badge-teal {
+  background-color: var(--primary-light);
+  color: var(--primary);
+}
+
+.sh-type-badge.sh-badge-red {
+  background-color: rgba(244, 63, 94, 0.06);
+  color: #f43f5e;
+}
+
+.sh-type-badge.sh-badge-orange {
+  background-color: rgba(249, 115, 22, 0.08);
+  color: #f97316;
+}
+
+.sh-type-badge.sh-badge-indigo {
+  background-color: var(--accent-light);
+  color: var(--accent);
+}
+
+.td-positive {
+  font-weight: 600;
+  color: var(--secondary) !important;
+}
+
+.td-negative {
+  font-weight: 600;
+  color: #f43f5e !important;
+}
+
+/* ==========================================================================
+   LEDGER DATA SHEET FOOTER BLOCK
+   ========================================================================== */
+.sh-footer {
+  padding: 16px 4px;
+}
+
+.sh-count {
+  font-size: 13px;
+  color: var(--text-light);
+  margin: 0;
+}
+
+.sh-count strong {
+  color: var(--text-dark);
+}
+
+/* ==========================================================================
+   RESPONSIVE DATA CONTEXT MUTATIONS
+   ========================================================================== */
+@media (max-width: 992px) {
+  .stock-history-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .sh-search-wrapper {
+    max-width: 100%;
+  }
+  .sh-select {
+    width: 100%;
+  }
+}

@@ -1,0 +1,41 @@
+/* ==============================================
+   ADD PHARMACY — UNIFIED PALETTE
+   ============================================== */
+
+.add-pharmacy {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.addp-header {
+  margin-bottom: 28px;
+}
+
+.addp-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 6px 0;
+  letter-spacing: -0.03em;
+}
+
+.addp-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 0;
+  font-weight: 400;
+}
+
+.addp-form {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .addp-form {
+    padding: 24px 20px;
+  }
+}

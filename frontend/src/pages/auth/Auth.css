@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* ─────────────────────────────────────
+   LAYOUT
+───────────────────────────────────── */
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1.02fr;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─────────────────────────────────────
+   LEFT PANEL — Matches clinical deep pine & emerald
+───────────────────────────────────── */
+.auth-left {
+  background: linear-gradient(135deg, #0b2523 0%, #0f766e 100%); /* Deep Pine to Deep Teal */
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 48px 56px 56px;
+  z-index: 0;
+  box-shadow: inset -20px 0 40px rgba(0,0,0,0.15);
+}
+
+/* Subtle dot grid — same as homepage hero */
+.auth-left::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 52px 52px;
+  pointer-events: none;
+}
+
+/* Bottom-right glow blob — clinical Indigo */
+.auth-left::after {
+  content: "";
+  position: absolute;
+  bottom: -150px;
+  right: -150px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.2) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* Top-left glow blob — soft premium Teal */
+.auth-left-glow-top {
+  position: absolute;
+  top: -100px;
+  left: -100px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(13, 148, 136, 0.25) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Back link button */
+.auth-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  margin-bottom: 56px;
+  width: fit-content;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 100px;
+  backdrop-filter: blur(8px);
+}
+.auth-back:hover { 
+  color: #ffffff; 
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.18);
+  transform: translateX(-4px); 
+}
+
+/* Brand logo */
+.auth-brand-name {
+  font-size: 32px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 1px;
+  margin: 0 0 8px;
+  background: linear-gradient(to right, #ffffff, #80cbc4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.auth-brand-sub {
+  font-size: 15px;
+  color: rgba(178, 223, 219, 0.7);
+  font-weight: 500;
+  margin: 0 0 40px;
+  letter-spacing: 0.2px;
+}
+
+/* Illustration spacing */
+.auth-illo {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 0;
+}
+.auth-illo svg {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+/* Left panel features bullet list */
+.auth-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 40px;
+}
+.auth-features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: rgba(255,255,255,0.85);
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+.auth-features li svg {
+  color: #10b981; /* Operations Emerald check icon */
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 50%;
+  padding: 4px;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+/* ─────────────────────────────────────
+   RIGHT PANEL — Matches homepage #f8fafc canvas
+───────────────────────────────────── */
+.auth-right {
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 52px;
+  overflow-y: auto;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Header typography styles */
+.auth-head { margin-bottom: 36px; }
+
+.auth-eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #0d9488; /* Clinical Teal Badge */
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  margin-bottom: 12px;
+  background: rgba(13, 148, 136, 0.06);
+  padding: 4px 12px;
+  border-radius: 100px;
+  border: 1px solid rgba(13, 148, 136, 0.15);
+}
+
+.auth-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin-bottom: 8px;
+}
+
+.auth-sub {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.65;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+/* Core Form layouts */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.auth-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.auth-input {
+  padding: 11px 14px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+}
+.auth-input:focus {
+  border-color: #0d9488; /* Focus teal borders */
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+.auth-input::placeholder { color: #94a3b8; }
+
+/* Main CTA Button — matches homepage .btn-primary */
+.auth-btn {
+  width: fit-content;
+  align-self: center;
+  padding: 13px 32px;
+  background: #0d9488; /* Clinical Teal */
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.01em;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 16px rgba(13, 148, 136, 0.2);
+  margin-top: 8px;
+}
+.auth-btn:hover {
+  background: #0f766e; /* Deep Teal Emerald shadow blend */
+  box-shadow: 0 6px 22px rgba(13, 148, 136, 0.35);
+  transform: translateY(-1px);
+}
+.auth-btn:active { transform: translateY(0); }
+
+/* Bottom layout redirect option switch line links */
+.auth-switch {
+  text-align: center;
+  font-size: 13px;
+  color: #94a3b8;
+}
+.auth-switch-link {
+  color: #0d9488;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.auth-switch-link:hover { color: #0f766e; }
+
+/* ─────────────────────────────────────
+   RESPONSIVE
+───────────────────────────────────── */
+@media (max-width: 860px) {
+  .auth-page { grid-template-columns: 1fr; }
+  .auth-left { display: none; }
+  .auth-right { padding: 48px 28px; }
+}

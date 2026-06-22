@@ -1,0 +1,369 @@
+/* ==========================================================================
+   INVENTORY - HIGH-END PROFESSIONAL DATA GRID ARCHITECTURE
+   ========================================================================== */
+
+.all-medicines {
+  max-width: 1600px;
+  margin: 0 auto;
+  animation: fadeIn Inventory 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.am-header {
+  margin-bottom: 32px;
+}
+
+.am-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 4px 0;
+  letter-spacing: -0.02em;
+}
+
+.am-subtitle {
+  font-size: 13.5px;
+  color: var(--text-light);
+  margin: 0;
+  font-weight: 400;
+}
+
+/* ==========================================================================
+   KPIS MATRIX SUMMARY CARDS OVERRIDES 
+   ========================================================================== */
+.am-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+/* Chart card */
+.am-chart-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border);
+  padding: 24px;
+  margin-bottom: 28px;
+}
+.am-chart-header { margin-bottom: 16px; }
+.am-chart-title { font-size: 15px; font-weight: 700; color: var(--text-dark); margin: 0 0 4px 0; }
+.am-chart-subtitle { font-size: 12.5px; color: var(--text-light); margin: 0; }
+.am-chart-wrap { height: 220px; }
+
+.am-stat-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.am-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(13, 148, 136, 0.2);
+}
+
+.am-stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.am-stat-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+}
+
+.am-stat-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Alignment Token Fills */
+.stat-teal .am-stat-icon   { background-color: var(--primary-light); color: var(--primary); }
+.stat-green .am-stat-icon  { background-color: var(--secondary-light); color: var(--secondary); }
+.stat-indigo .am-stat-icon { background-color: var(--accent-light); color: var(--accent); }
+.stat-amber .am-stat-icon  { background-color: rgba(245, 158, 11, 0.06); color: #f59e0b; }
+.stat-red .am-stat-icon    { background-color: rgba(244, 63, 94, 0.06); color: #f43f5e; }
+
+.am-stat-value {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 4px 0;
+  letter-spacing: -0.04em;
+}
+
+.am-stat-sub {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   FILTER REGISTRY PLATFORM
+   ========================================================================== */
+.am-toolbar {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.search-input-wrapper,
+.select-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input-wrapper { flex: 1; max-width: 440px; }
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  color: var(--text-light);
+  pointer-events: none;
+}
+
+.filter-icon {
+  position: absolute;
+  left: 16px;
+  color: var(--text-light);
+  pointer-events: none;
+}
+
+.am-search {
+  width: 100%;
+  padding: 12px 16px 12px 44px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  color: var(--text-dark);
+  transition: all 0.2s ease;
+  background-color: var(--bg-card);
+}
+
+.am-search:focus {
+  outline: none;
+  border-color: var(--primary-border);
+  box-shadow: 0 0 0 4px var(--primary-light);
+}
+
+.am-select {
+  padding: 12px 24px 12px 42px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  color: var(--text-dark);
+  background-color: var(--bg-card);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  appearance: none;
+}
+
+.am-select:focus {
+  outline: none;
+  border-color: var(--primary-border);
+  box-shadow: 0 0 0 4px var(--primary-light);
+}
+
+/* ==========================================================================
+   PREMIUM SHEET GRAPH VIEW 
+   ========================================================================== */
+.am-table-wrapper {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  overflow-x: auto;
+  box-shadow: var(--shadow-sm);
+}
+
+.am-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.am-table th {
+  padding: 16px 24px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--bg-main);
+}
+
+.am-table td {
+  padding: 16px 24px;
+  font-size: 13.5px;
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.am-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.am-table tbody tr:hover {
+  background-color: var(--bg-main);
+}
+
+/* Cell-level variations */
+.td-muted {
+  color: var(--text-muted) !important;
+}
+
+.td-name {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.td-stock {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.td-dark {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.category-pill {
+  display: inline-flex;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.td-empty {
+  text-align: center;
+  color: var(--text-light);
+  padding: 60px 24px !important;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   STATUS INDICATORS CONTEXT PILLS
+   ========================================================================== */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.status-badge.status-teal {
+  background-color: var(--primary-light);
+  color: var(--primary);
+}
+
+.status-badge.status-amber {
+  background-color: rgba(245, 158, 11, 0.06);
+  color: #f59e0b;
+}
+
+.status-badge.status-red {
+  background-color: rgba(244, 63, 94, 0.06);
+  color: #f43f5e;
+}
+
+/* ==========================================================================
+   ACTION BUTTON SYSTEM NODE CONTROLS
+   ========================================================================== */
+.am-actions {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.action-btn-icon {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+  color: var(--text-muted);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.action-btn-icon:hover {
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border-color: var(--primary-border);
+}
+
+.action-btn-icon.delete-btn { color: #ef4444; }
+.action-btn-icon.delete-btn:hover { background: #fef2f2; border-color: #fca5a5; }
+
+/* ==========================================================================
+   TABLE FOOTER PANEL REGION
+   ========================================================================== */
+.am-footer {
+  padding: 16px 4px;
+}
+
+.am-footer p {
+  font-size: 13px;
+  color: var(--text-light);
+  margin: 0;
+}
+
+.am-footer strong {
+  color: var(--text-dark);
+}
+
+/* ==========================================================================
+   RESPONSIVE LAYOUT MATRIX MUTATIONS
+   ========================================================================== */
+@media (max-width: 992px) {
+  .am-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .search-input-wrapper {
+    max-width: 100%;
+  }
+  .am-select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .am-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Modal */
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.4);
+  display: flex; align-items: center; justify-content: center; z-index: 1000;
+}
+.order-modal {
+  background: #fff; border-radius: 14px; padding: 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15); max-height: 90vh; overflow-y: auto;
+}
+.modal-actions { display: flex; gap: 10px; justify-content: flex-end; }

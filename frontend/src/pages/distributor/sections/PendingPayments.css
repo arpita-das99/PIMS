@@ -1,0 +1,58 @@
+.pending-payments { padding: 0; }
+.pp-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.pp-subtitle { color: #64748b; font-size: 13px; margin: 0; }
+.pp-refresh-btn {
+  display: flex; align-items: center; gap: 6px;
+  padding: 8px 14px; background: #f1f5f9; border: 1px solid #e2e8f0;
+  border-radius: 8px; font-size: 13px; color: #475569; cursor: pointer;
+}
+
+.pp-tabs { display: flex; gap: 6px; margin-bottom: 16px; }
+.pp-tab {
+  padding: 7px 14px; border: 1px solid #e2e8f0; border-radius: 8px;
+  background: #fff; font-size: 13px; color: #64748b; cursor: pointer;
+  display: flex; align-items: center; gap: 6px;
+}
+.pp-tab.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+.pp-tab-count {
+  background: #ef4444; color: #fff; border-radius: 10px;
+  padding: 1px 6px; font-size: 10px; font-weight: 700;
+}
+.pp-tab.active .pp-tab-count { background: #fff; color: #0f172a; }
+
+.pp-table-wrapper { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: auto; }
+.pp-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.pp-table th {
+  padding: 12px 16px; text-align: left; font-size: 11px; font-weight: 600;
+  color: #94a3b8; text-transform: uppercase; letter-spacing: 0.5px;
+  background: #f8fafc; border-bottom: 1px solid #f1f5f9;
+}
+.pp-table td { padding: 13px 16px; border-bottom: 1px solid #f1f5f9; color: #334155; }
+.pp-table tr:last-child td { border-bottom: none; }
+.pp-row-overdue { background: #fff8f8; }
+.pp-table tr:hover td { background: #f8fafc; }
+.pp-row-overdue:hover td { background: #fff1f1 !important; }
+
+.td-muted { color: #94a3b8 !important; }
+.td-id { font-weight: 600; font-family: monospace; font-size: 12px; color: #1e293b !important; }
+.td-amount { font-weight: 700; color: #0f172a !important; }
+.td-overdue { color: #ef4444 !important; font-weight: 600; }
+.pp-overdue-flag { color: #f59e0b; }
+
+.pp-empty { text-align: center; padding: 40px; color: #94a3b8; }
+.pp-status {
+  display: inline-block; padding: 3px 10px; border-radius: 20px;
+  font-size: 11px; font-weight: 600;
+}
+.pp-status.paid { background: #d1fae5; color: #059669; }
+.pp-status.unpaid { background: #fef9c3; color: #b45309; }
+.pp-status.overdue { background: #fee2e2; color: #dc2626; }
+.pp-status.partial { background: #dbeafe; color: #2563eb; }
+
+.pp-mark-paid-btn {
+  display: flex; align-items: center; gap: 5px;
+  padding: 6px 12px; background: #0f172a; color: #fff;
+  border: none; border-radius: 7px; font-size: 12px; cursor: pointer;
+}
+.pp-mark-paid-btn:hover { background: #1e293b; }
+.pp-paid-label { color: #10b981; font-size: 12px; font-weight: 600; }

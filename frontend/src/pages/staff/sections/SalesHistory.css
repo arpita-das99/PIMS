@@ -1,0 +1,84 @@
+/* ============================================
+   SALES HISTORY - PROFESSIONAL TABLE VIEW
+   ============================================ */
+
+.sales-history {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.sales-header {
+  margin-bottom: 28px;
+}
+
+.sales-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+}
+
+.sales-subtitle {
+  font-size: 14px;
+  color: #8a9bb0;
+  margin: 0;
+  font-weight: 500;
+}
+
+.sales-table-wrapper {
+  background-color: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2e8ed;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.sales-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sales-table thead {
+  background-color: #f8fafb;
+  border-bottom: 2px solid #e2e8ed;
+}
+
+.sales-table th {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sales-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #2c3e50;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.sales-table tbody tr {
+  transition: background-color 0.15s;
+}
+
+.sales-table tbody tr:hover {
+  background-color: #f8fafb;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 768px) {
+  .sales-table {
+    font-size: 13px;
+  }
+  
+  .sales-table th,
+  .sales-table td {
+    padding: 12px 14px;
+  }
+}
