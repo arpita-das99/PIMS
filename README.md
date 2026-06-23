@@ -140,30 +140,6 @@ Once all three are running, open `http://localhost:3000` in your browser.
 
 ---
 
-## Folder Structure
-
-PIMS-ver1/
-├── backend/
-│   ├── config/         # MongoDB connection
-│   ├── controllers/    # Route handlers
-│   ├── middleware/     # JWT auth middleware
-│   ├── models/         # Mongoose schemas
-│   ├── routes/         # Express route definitions
-│   └── server.js       # Entry point
-├── frontend/
-│   └── src/
-│       ├── pages/      # Role-based dashboards (admin, staff, distributor)
-│       └── services/   # Axios API service functions
-└── AI/
-    ├── datasets/       # Training CSV data
-    ├── models/         # DemandModel and BusinessModel classes
-    ├── saved_models/   # Trained .pkl model files
-    ├── app.py          # Flask entry point
-    └── train_models.py # Model training script
-
-
----
-
 ## API Overview
 
 | Base Route | Description |
